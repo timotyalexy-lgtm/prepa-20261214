@@ -1,0 +1,21 @@
+digraph MCD {
+    rankdir=LR;
+    node [shape=record, fontname="Sans"];
+
+    DEPOT [label="{DEPOT|id_depot PK\lnom UQ\ladresse}"];
+    ZONE [label="{ZONE_LIVRAISON|id_zone PK\lnom UQ}"];
+    DIST [label="{DISTANCE_ZONE|id_depot PK,FK\lid_zone PK,FK\ldistance_km}"];
+    MOTO [label="{MOTO|id_moto PK\limmatriculation UQ\lmodele\lversement_minimum}"];
+    LIVREUR [label="{LIVREUR|id_livreur PK\lnom\lprenom\ltelephone}"];
+    TOURNEE [label="{TOURNEE|id_tournee PK\ldate_debut\ldate_fin\lrecette\lcarburant}"];
+    PANNE [label="{PANNE|id_panne PK\ldate_debut\ldate_fin\lmotif}"];
+    PARAM [label="{PARAM_SALAIRE|id_param PK\ldate_application UQ\ltaux_haut\ltaux_bas}"];
+
+    DEPOT -> DIST [label="1,n"];
+    ZONE -> DIST [label="1,n"];
+    DEPOT -> TOURNEE [label="1,1"];
+    ZONE -> TOURNEE [label="1,1"];
+    MOTO -> TOURNEE [label="1,1"];
+    LIVREUR -> TOURNEE [label="1,1"];
+    MOTO -> PANNE [label="1,1"];
+}
