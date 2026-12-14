@@ -29,7 +29,7 @@
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 4/ 6                                |
+| 0. Préparation                         | 6/ 6                                |
 | 1. Conception de la base               | / 8                                 |
 | 2. Jeu de données de test              | / 6                                 |
 | 3. Saisie des tournées                 | / 5                                 |
@@ -49,8 +49,8 @@
 | [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | nomena | fait    |          |
 | [ x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | timoty | fait    |          |
 | [x ] | Connexion à la base configurée et testée                                   | nomena | fait    |          |
-| [ ]  | Répartition des tâches entre les deux membres du binôme                    |        | À faire |          |
-| [ ]  | Lecture complète du sujet et liste des questions au besoin                 |        | À faire |          |
+| [ x] | Répartition des tâches entre les deux membres du binôme                    | us     | fait    |          |
+| [ ]  | Lecture complète du sujet et liste des questions au besoin                 | us     | À faire |          |
 
 ## 1. Conception de la base de données
 
@@ -152,10 +152,10 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 ## Journal de bord 
 
-| Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| Date       | Travail réalisé | Difficultés rencontrées           | Prochaine étape        |
+| ---------- | --------------- | --------------------------------- | ---------------------- |
+| 14/12/2006 | partie 0 6/6    | pour git on a eu quelque probleme |  on ataque la partie 1 |
+|            |                 |                                   |                        |
+|            |                 |                                   |                        |
 
 
