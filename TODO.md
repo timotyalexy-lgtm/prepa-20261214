@@ -13,149 +13,146 @@
 
 ## Identification du groupe
 
-| Champ | Valeur |
-|---|---|
-| Étudiant 1 : nom, prénom | RANDRIANARISON Nomentsoa Edwin|
-| Étudiant 1 : numéro étudiant | 5048 |
-| Étudiant 1 : user Git |nomenaost-beep |
-| Étudiant 2 : nom, prénom |RAJAONARISON Timoty Alexy Hoerson |
-| Étudiant 2 : numéro étudiant | 5016|
-| Étudiant 2 : user Git | timotyalexy-lgmt|
-| SGBD choisi (MySQL ou PostgreSQL) | MySQQL |
-| Lien du dépôt Git |https://github.com/timotyalexy-lgtm/prepa-20261214.git |
-| Date de dernière mise à jour | 14/12/2026|
+| Champ                             | Valeur                                                 |
+| --------------------------------- | ------------------------------------------------------ |
+| Étudiant 1 : nom, prénom          | RANDRIANARISON Nomentsoa Edwin                         |
+| Étudiant 1 : numéro étudiant      | 5048                                                   |
+| Étudiant 1 : user Git             | nomenaost-beep                                         |
+| Étudiant 2 : nom, prénom          | RAJAONARISON Timoty Alexy Hoerson                      |
+| Étudiant 2 : numéro étudiant      | 5016                                                   |
+| Étudiant 2 : user Git             | timotyalexy-lgmt                                       |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                                  |
+| Lien du dépôt Git                 | https://github.com/timotyalexy-lgtm/prepa-20261214.git |
+| Date de dernière mise à jour      | 15/12/2026                                             |
 
 ## Avancement global
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 6/ 6                                |
-| 1. Conception de la base               | 3/ 8                                |
-| 2. Jeu de données de test              | / 6                                 |
-| 3. Saisie des tournées                 | / 5                                 |
-| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
-| 5. Pannes et disponibilité             | / 5                                 |
-| 6. Salaire des livreurs                | / 7                                 |
-| 7. Application web (Flight MVC)        | / 7                                 |
-| 8. Finalisation                        | / 5                                 |
+| 0. Préparation                         |  6/ 6                               |
+| 1. Conception de la base               | 5 / 8                               |
+| 2. Jeu de données de test              | 0 / 6                               |
+| 3. Saisie des tournées                 | 0 / 5                               |
+| 4. Requêtes : bénéfices et rentabilité | 0 / 7                               |
+| 5. Pannes et disponibilité             | 0 / 5                               |
+| 6. Salaire des livreurs                | 0 / 7                               |
+| 7. Application web (Flight MVC)        | 0 / 7                               |
+| 8. Finalisation                        | 0 / 5                               |
 
 ---
 
 ## 0. Préparation
 
-| ✔    | Tâche                                                                      | Qui    | Statut  | Remarque |
-| ---- | -------------------------------------------------------------------------- | ------ | ------- | -------- |
-| [x]  | Dépôt Git créé et partagé avec l'enseignant                                | timoty | fait    |          |
-| [x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | nomena | fait    |          |
-| [ x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | timoty | fait    |          |
-| [x ] | Connexion à la base configurée et testée                                   | nomena | fait    |          |
-| [ x] | Répartition des tâches entre les deux membres du binôme                    | us     | fait    |          |
-| [ ]  | Lecture complète du sujet et liste des questions au besoin                 | us     | À faire |          |
+| ✔   | Tâche                                                                      | Qui       | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                | timoty    | Fait    |          |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | nomena    | Fait    |          |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | timoty    | Fait    |          |
+| [x] | Connexion à la base configurée et testée                                   | nomena    | Fait    |          |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | nous deux | Fait    |          |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | nous deux | À faire |          |
 
 ## 1. Conception de la base de données
 
-| ✔    | Tâche                                                                                              | Qui    | Statut  | Remarque                                                       |
-| ---- | -------------------------------------------------------------------------------------------------- | ------ | ------- | -------------------------------------------------------------- |
-| [ x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | nomena | fait    | on ne savais si il fallait cree un document doc pour les regle |
-| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | us     | fait    |                                                                |
-| [ ]  | Modèle logique de données (MLD) rédigé                                                             |        | encour  |                                                                |
-| [ ]  | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |        | À faire |                                                                |
-| [ ]  | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |        | À faire |                                                                |
-| [ ]  | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |        | À faire |                                                                |
-| [ ]  | Table des pannes de moto (date de début, date de fin)                                              |        | À faire |                                                                |
-| [ ]  | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          |        | À faire |                                                                |
+| ✔   | Tâche                                                                                              | Qui    | Statut   | Remarque                                                       |
+| --- | -------------------------------------------------------------------------------------------------- | ------ | -------- | -------------------------------------------------------------- |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | nomena | Fait     | À corriger : RG9 doit dire « supérieur ou égal » (comme le sujet) |
+| [x] | Modèle conceptuel de données (MCD) dessiné                                                         | timoty | Fait     |                                                                |
+| [x] | Modèle logique de données (MLD) rédigé                                                             | nomena | Fait     |                                                                |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | nomena | Fait     |                                                                |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | timoty   |fait                                                                |
+| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | nomena | En cours | Présente dans `create_tables.sql`, à tester                    |
+| [ ] | Table des pannes de moto (date de début, date de fin)                                              | timoty | En cours | Présente dans `create_tables.sql`, à tester                    |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | nomena | En cours | Présente dans `create_tables.sql`, à tester                    |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| ✔   | Tâche                                                                      | Qui    | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------- | ------ | ------- | -------- |
+| [ ] | Script `insert_data.sql` créé                                              | timoty | À faire |          |
+| [ ] | Au moins 4 motos et 4 livreurs                                             | nomena | À faire |          |
+| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances      | timoty | À faire |          |
+| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour   | nomena | À faire |          |
+| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | timoty | À faire |          |
+| [ ] | Pannes insérées, dont une qui chevauche deux mois                          | nomena | À faire |          |
 
 ## 3. Saisie des tournées
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| ✔   | Tâche                                                                                                 | Qui    | Statut  | Remarque |
+| --- | ----------------------------------------------------------------------------------------------------- | ------ | ------- | -------- |
+| [ ] | Formulaire de saisie : date et heure de début                                                         | timoty | À faire |          |
+| [ ] | Formulaire de saisie : date et heure de fin                                                           | nomena | À faire |          |
+| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                           | timoty | À faire |          |
+| [ ] | Formulaire de saisie : montant du carburant                                                           | nomena | À faire |          |
+| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début   | timoty | À faire |          |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| ✔   | Tâche                                                                      | Qui    | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------- | ------ | ------- | -------- |
+| [ ] | 1. Liste par jour des motos et du livreur correspondant                    | nomena | À faire |          |
+| [ ] | 1.a Colonne « kilomètres effectués »                                       | timoty | À faire |          |
+| [ ] | 1.b Colonne « montant recette »                                            | nomena | À faire |          |
+| [ ] | 1.c Colonne « montant carburant »                                          | timoty | À faire |          |
+| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | nomena | À faire |          |
+| [ ] | 3. Total du montant bénéfice par jour                                      | timoty | À faire |          |
+| [ ] | 4. Tournées les plus rentables par jour                                    | nomena | À faire |          |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
 ## 5. Pannes et disponibilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
+| ✔   | Tâche                                                                                      | Qui    | Statut  | Remarque |
+| --- | ------------------------------------------------------------------------------------------ | ------ | ------- | -------- |
+| [ ] | Saisie d'une période de panne pour une moto                                                | timoty | À faire |          |
+| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date)                         | nomena | À faire |          |
+| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | timoty | À faire |          |
+| [ ] | Cas testé : panne à cheval sur deux mois                                                   | nomena | À faire |          |
+| [ ] | Résultats vérifiés à la main sur un exemple                                                | timoty | À faire |          |
 
 ## 6. Salaire des livreurs
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | | À faire | |
-| [ ] | Règle : 8 % du versement si versement < minimum | | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
-| [ ] | Affichage du salaire journalier de chaque livreur | | À faire | |
-| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | |
+| ✔   | Tâche                                                                                    | Qui    | Statut  | Remarque |
+| --- | ---------------------------------------------------------------------------------------- | ------ | ------- | -------- |
+| [ ] | Saisie du versement minimum par moto                                                     | nomena | À faire |          |
+| [ ] | Versement du jour = total des recettes de la moto pour la journée                        | timoty | À faire |          |
+| [ ] | Règle : 25 % du versement si versement ≥ minimum                                         | nomena | À faire |          |
+| [ ] | Règle : 8 % du versement si versement < minimum                                          | timoty | À faire |          |
+| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application                              | nomena | À faire |          |
+| [ ] | Affichage du salaire journalier de chaque livreur                                        | timoty | À faire |          |
+| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | nomena | À faire |          |
 
 Indice de conception : conserver l'historique des paramètres avec une date d'application, ou enregistrer le pourcentage utilisé au moment du calcul.
 
 ## 7. Application web (Flight MVC)
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Routes définies et documentées | | À faire | |
-| [ ] | Page liste journalière motos / livreurs (requête 1) | | À faire | |
-| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | | À faire | |
-| [ ] | Page des tournées les plus rentables par jour (requête 4) | | À faire | |
-| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | | À faire | |
-| [ ] | Page salaire journalier et page de paramétrage des pourcentages | | À faire | |
-| [ ] | Navigation entre les pages (menu) | | À faire | |
+| ✔   | Tâche                                                          | Qui    | Statut  | Remarque |
+| --- | -------------------------------------------------------------- | ------ | ------- | -------- |
+| [ ] | Routes définies et documentées                                 | timoty | À faire |          |
+| [ ] | Page liste journalière motos / livreurs (requête 1)            | nomena | À faire |          |
+| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | timoty | À faire |          |
+| [ ] | Page des tournées les plus rentables par jour (requête 4)      | nomena | À faire |          |
+| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes       | timoty | À faire |          |
+| [ ] | Page salaire journalier et page de paramétrage des pourcentages | nomena | À faire |          |
+| [ ] | Navigation entre les pages (menu)                              | timoty | À faire |          |
 
 ## 8. Finalisation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Application testée de bout en bout avec le jeu de données | | À faire | |
-| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | | À faire | |
-| [ ] | `README.md` : installation, identifiants de test, répartition du travail | | À faire | |
-| [ ] | Dernier commit poussé avant l'heure limite | | À faire | |
-| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | | À faire | |
+| ✔   | Tâche                                                                                  | Qui       | Statut  | Remarque |
+| --- | -------------------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [ ] | Application testée de bout en bout avec le jeu de données                              | nomena    | À faire |          |
+| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | timoty    | À faire |          |
+| [ ] | `README.md` : installation, identifiants de test, répartition du travail               | nomena    | À faire |          |
+| [ ] | Dernier commit poussé avant l'heure limite                                             | timoty    | À faire |          |
+| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes               | nous deux | À faire |          |
 
 ---
 
-## Journal de bord 
+## Journal de bord
 
-| Date       | Travail réalisé | Difficultés rencontrées           | Prochaine étape        |
-| ---------- | --------------- | --------------------------------- | ---------------------- |
-| 14/12/2006 | partie 0 6/6    | pour git on a eu quelque probleme |  on ataque la partie 1 |
-|            |                 |                                   |                        |
-|            |                 |                                   |                        |
-
-
+| Date       | Travail réalisé                              | Difficultés rencontrées           | Prochaine étape                          |
+| ---------- | -------------------------------------------- | --------------------------------- | ---------------------------------------- |
+| 14/12/2026 | Partie 0 (5/6), début partie 1               | Quelques problèmes avec Git       | Finir la partie 1                        |
+| 15/12/2026 | MCD, MLD, règles de gestion, tables écrites  |                                   | Tester les scripts SQL, puis `requetes.sql` |
