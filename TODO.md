@@ -29,10 +29,10 @@
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         |  6/ 6                               |
-| 1. Conception de la base               | 5 / 8                               |
-| 2. Jeu de données de test              | 0 / 6                               |
-| 3. Saisie des tournées                 | 0 / 5                               |
+| 0. Préparation                         | 6 / 6                               |
+| 1. Conception de la base               | 8 / 8                               |
+| 2. Jeu de données de test              | 6 / 6                               |
+| 3. Saisie des tournées                 | 5 / 5                               |
 | 4. Requêtes : bénéfices et rentabilité | 0 / 7                               |
 | 5. Pannes et disponibilité             | 0 / 5                               |
 | 6. Salaire des livreurs                | 0 / 7                               |
@@ -50,7 +50,7 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | timoty    | Fait    |          |
 | [x] | Connexion à la base configurée et testée                                   | nomena    | Fait    |          |
 | [x] | Répartition des tâches entre les deux membres du binôme                    | nous deux | Fait    |          |
-| [x] | Lecture complète du sujet et liste des questions au besoin                 | nous deux | À faire |          |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | nous deux | Fait    |          |
 
 ## 1. Conception de la base de données
 
@@ -60,10 +60,10 @@
 | [x] | Modèle conceptuel de données (MCD) dessiné                                                         | timoty | Fait     |                                                                |
 | [x] | Modèle logique de données (MLD) rédigé                                                             | nomena | Fait     |                                                                |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | nomena | Fait     |                                                                |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | timoty   |fait                                                                |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | nomena | fait | Présente dans `create_tables.sql`, à tester                    |
-| [x] | Table des pannes de moto (date de début, date de fin)                                              | timoty | En cours | Présente dans `create_tables.sql`, à tester                    |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | nomena | fait | Présente dans `create_tables.sql`, à tester                    |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | timoty | Fait     |                                                                |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | nomena | Fait     | Table `tournee` dans `create_tables.sql`                       |
+| [x] | Table des pannes de moto (date de début, date de fin)                                              | timoty | Fait     | Table `panne` dans `create_tables.sql`                         |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | nomena | Fait     | Table `param_salaire` dans `create_tables.sql`                 |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,22 +71,22 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔   | Tâche                                                                      | Qui    | Statut  | Remarque |
 | --- | -------------------------------------------------------------------------- | ------ | ------- | -------- |
-| [x] | Script `insert_data.sql` créé                                              | timoty | fait |          |
-| [x] | Au moins 4 motos et 4 livreurs                                             | nomena | fait |          |
-| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances      | timoty | fait |          |
-| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour   | nomena | fait |          |
-| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | timoty | fait |          |
-| [x] | Pannes insérées, dont une qui chevauche deux mois                          | nomena | fait |          |
+| [x] | Script `insert_data.sql` créé                                              | timoty | Fait    |          |
+| [x] | Au moins 4 motos et 4 livreurs                                             | nomena | Fait    |          |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances      | timoty | Fait    |          |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour   | nomena | Fait    |          |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | timoty | Fait    |          |
+| [x] | Pannes insérées, dont une qui chevauche deux mois                          | nomena | Fait    |          |
 
 ## 3. Saisie des tournées
 
 | ✔   | Tâche                                                                                                 | Qui    | Statut  | Remarque |
 | --- | ----------------------------------------------------------------------------------------------------- | ------ | ------- | -------- |
-| [ ] | Formulaire de saisie : date et heure de début                                                         | timoty | À faire |          |
-| [ ] | Formulaire de saisie : date et heure de fin                                                           | nomena | À faire |          |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                           | timoty | À faire |          |
-| [ ] | Formulaire de saisie : montant du carburant                                                           | nomena | À faire |          |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début   | timoty | À faire |          |
+| [x] | Formulaire de saisie : date et heure de début                                                         | timoty | Fait    |          |
+| [x] | Formulaire de saisie : date et heure de fin                                                           | nomena | Fait    |          |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                           | timoty | Fait    |          |
+| [x] | Formulaire de saisie : montant du carburant                                                           | nomena | Fait    |          |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début   | timoty | Fait    |          |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
@@ -155,4 +155,4 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 | Date       | Travail réalisé                              | Difficultés rencontrées           | Prochaine étape                          |
 | ---------- | -------------------------------------------- | --------------------------------- | ---------------------------------------- |
 | 14/12/2026 | Partie 0 (5/6), début partie 1               | Quelques problèmes avec Git       | Finir la partie 1                        |
-| 15/12/2026 | MCD, MLD, règles de gestion, tables écrites  |                                   | Tester les scripts SQL, puis `requetes.sql` |
+| 15/12/2026 | Parties 1, 2 et 3 terminées (base, jeu de données, formulaire de saisie des tournées avec contrôles) | Driver `pdo_mysql` manquant, réglé avec le PHP de XAMPP | Partie 4 : `requetes.sql` (bénéfices et rentabilité) |
