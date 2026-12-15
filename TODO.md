@@ -61,9 +61,9 @@
 | [x] | Modèle logique de données (MLD) rédigé                                                             | nomena | Fait     |                                                                |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | nomena | Fait     |                                                                |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | timoty   |fait                                                                |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | nomena | En cours | Présente dans `create_tables.sql`, à tester                    |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              | timoty | En cours | Présente dans `create_tables.sql`, à tester                    |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | nomena | En cours | Présente dans `create_tables.sql`, à tester                    |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | nomena | fait | Présente dans `create_tables.sql`, à tester                    |
+| [x] | Table des pannes de moto (date de début, date de fin)                                              | timoty | En cours | Présente dans `create_tables.sql`, à tester                    |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | nomena | fait | Présente dans `create_tables.sql`, à tester                    |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔   | Tâche                                                                      | Qui    | Statut  | Remarque |
 | --- | -------------------------------------------------------------------------- | ------ | ------- | -------- |
-| [ ] | Script `insert_data.sql` créé                                              | timoty | À faire |          |
-| [ ] | Au moins 4 motos et 4 livreurs                                             | nomena | À faire |          |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances      | timoty | À faire |          |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour   | nomena | À faire |          |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | timoty | À faire |          |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois                          | nomena | À faire |          |
+| [x] | Script `insert_data.sql` créé                                              | timoty | fait |          |
+| [x] | Au moins 4 motos et 4 livreurs                                             | nomena | fait |          |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances      | timoty | fait |          |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour   | nomena | fait |          |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | timoty | fait |          |
+| [x] | Pannes insérées, dont une qui chevauche deux mois                          | nomena | fait |          |
 
 ## 3. Saisie des tournées
 
